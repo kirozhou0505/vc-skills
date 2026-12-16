@@ -1,0 +1,4 @@
+interface:
+  display_name: "VC创始人访谈问题"
+  short_description: "按一线VC访谈节奏生成首轮问题与二轮尽调核验清单"
+  default_prompt: "使用 $vc-founder-interview-questions 为这份项目材料生成首轮创始人访谈问题和二轮 DD 核验清单。"
